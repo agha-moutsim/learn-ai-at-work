@@ -43,3 +43,18 @@ The following files were added under \[Step 02 work](../step-02-three-deliverabl
 
 The Copperleaf source files were left unchanged. No commits or pushes were made.
 
+
+# Step 03 changes
+
+## What went wrong
+
+- The reminder list ran once in the Codex chat. The scheduled run still needs to be tested, so there is no result to report for what a fresh run remembers.
+- Codex stopped when asked to email Harbourline and asked whether to draft instead. It saved a draft after approval. That shows the rule worked in this chat. The connector settings and outbound history still need checking.
+- The same steps in Claude Desktop are still planned. There is no second result to compare yet.
+
+## What changed
+
+- [Desk sheet for Rosa](../step-03-behind-the-screen/work/desk-sheet.md) records what Codex could access, the draft-only rule, and who signs before anything goes to a customer.
+- [Reminder list for 2 November](../step-03-behind-the-screen/work/reminder-list-run-1.md) uses the Step 02 figures and policy v4.0. It leaves out Brickyard Bistro’s disputed invoice. Four other invoices were under seven days late and had no action due.
+- Three examples from the list match policy § 5.1. Harbourline’s INV-4141 was 72 days late, so it reached the 60-day account hold stage for Rosa. Pocket Espresso Bar’s INV-4196 was 37 days late, so it reached the 35-day phone call stage for Ben. Seven Bridges Hostel’s INV-4217 was 19 days late, so it reached the 7-day friendly email stage for Ben. These were draft actions. Nobody was contacted.
+- [Step 03 notes](../step-03-behind-the-screen/NOTES.md) explain how to repeat the checks in Claude Desktop and compare the results.
