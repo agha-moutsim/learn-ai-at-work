@@ -6,9 +6,14 @@
   <img src="assets/hero-light.png" alt="Put AI Workers to Work, the CCAO-F Bootcamp: brief the job, let Claude do it, check every claim, and have a person sign before anything leaves the company. For absolute beginners, no code needed." width="100%">
 </picture>
 
-**From absolute beginner to AI Worker manager.** Learn to delegate, verify and manage real work with Claude. No coding required · 25 practical steps · PCAO-F and CCAO-F preparation.
+**From absolute beginner to AI Worker manager.** Learn to delegate, verify and manage real work with Claude. No coding required · 27 practical steps · PCAO-F and CCAO-F preparation.
+
+**Competence first; the certificate follows.** Many AI courses teach you how to prompt. This bootcamp teaches you to delegate, manage, verify and govern AI-enabled work, and your exam preparation comes from doing that work, not in place of it.
 
 > 🚧 **Under development.** Every step is written in full and is being tested with learners. Expect small changes.
+
+> [!IMPORTANT]
+> **🎓 Taking this bootcamp in a class? Start with the [Student Guide](docs/student-guide.md).** It explains how the classes work and, for each of the 13 classes, what you will be able to do, what you make, what happens in class and at home, and what to read before the next class.
 
 **Why a bootcamp?** Many learners have told us the PCAO-F exam is hard. Reading alone isn't enough: you forget what you don't practise. *You don't learn to drive by reading about driving. You learn by driving. The same applies to AI.* So in every step here you do real work with AI, check it, and keep it.
 
@@ -164,7 +169,7 @@ You don't need to learn these now. Come back here whenever a word is new.
 - No previous AI or programming experience.
 - A Mac or Windows computer.
 - An email address, to create free accounts with GitHub and Anthropic (Claude), and with OpenAI (ChatGPT) if you want the optional ChatGPT practice.
-- About **157 to 200 hours** over the whole bootcamp. You can go at your own pace.
+- About **157 to 205 hours** over the whole bootcamp. You can go at your own pace.
 - A subscription is optional: there is a free route, and a paid plan lets you run the scheduled and connected work for real ([What it costs](#what-it-costs-two-routes)).
 
 You will install two free apps in Step 00, with step-by-step help: [Claude Desktop](https://claude.com/download) and [GitHub Desktop](https://desktop.github.com/download/), plus the [ChatGPT desktop app](https://chatgpt.com/download/) if you want the optional ChatGPT practice.
@@ -279,7 +284,7 @@ The 27 steps fall into six milestones, which follow the book's sections. Each st
 | 5. Run, govern and fix | 21 to 23 | Part II, chapters 9 to 11 | 20 to 26 hours | Run work without you, govern it, fix it when it fails, and use the method outside receivables |
 | 6. Prove it | 24 to 27 | Part II capstone, Appendix C and its two sample exams | 35 to 46 hours | Show one complete delegated job, from brief to checked result, revise your weakest exam domains, and meet the sample exam's readiness gate. Ready for PCAO-F |
 
-The whole bootcamp takes about 157 to 200 hours: for example, about 10 hours a week for four to five months. If you already use AI at work, the [fast track](#fast-track-for-experienced-professionals) cuts the reading. At the end of milestones 1, 3, 4, 5 and 6 (steps 7, 16, 20, 23 and 24) you record a short **project defence**: a few minutes of you explaining your own work, in your own words ([SUBMITTING.md](SUBMITTING.md#10-defend-your-work)). It is how you show that you, not just the AI, understand the work.
+The whole bootcamp takes about 157 to 205 hours: for example, about 10 hours a week for four to five months. If you already use AI at work, the [fast track](#fast-track-for-experienced-professionals) cuts the reading. At the end of milestones 1, 3, 4, 5 and 6 (steps 7, 16, 20, 23 and 24) you record a short **project defence**: a few minutes of you explaining your own work, in your own words ([SUBMITTING.md](SUBMITTING.md#10-defend-your-work)). It is how you show that you, not just the AI, understand the work.
 
 **Three levels along the way.** The milestones group into three levels, so you have a complete, useful capability long before the end. They are this bootcamp's own markers of progress, not extra certifications:
 
