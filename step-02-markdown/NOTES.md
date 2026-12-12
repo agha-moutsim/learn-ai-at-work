@@ -1,4 +1,4 @@
-# Step 10 notes
+# Step 02 notes
 
 ## Fresh chat policy check
 

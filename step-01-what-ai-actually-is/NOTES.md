@@ -1,4 +1,4 @@
-# Step 09 comparison
+# Step 01 comparison
 
 ChatGPT declined to give a company-specific hold rule in both file-free runs. Both earlier Codex training-only answers also said they did not know the specific rule. These two trials per app show no difference in willingness to say they did not know. No Claude answers were recorded in this run.
 

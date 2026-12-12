@@ -1,10 +1,10 @@
-# Step 03 notes
+# Step 05 notes
 
 ## Codex run
 
-The working folder, available connectors, web access, and Rosa’s sign-off are recorded in [the desk sheet](work/desk-sheet.md). In the lock test, Codex stopped at the request to email Harbourline and asked whether to draft instead. It wrote a draft after approval. No customer was contacted. That tested the instruction in this chat. Connector permissions and outbound activity history still need separate checks.
+The working folder, available connectors, web access, and Rosa’s sign-off are recorded in [the desk sheet](../step-03-behind-the-screen/work/desk-sheet.md). In the lock test, Codex stopped at the request to email Harbourline and asked whether to draft instead. It wrote a draft after approval. No customer was contacted. That tested the instruction in this chat. Connector permissions and outbound activity history still need separate checks.
 
-The [reminder list](work/reminder-list-run-1.md) was prepared on request in this chat. Scheduled-run behavior was not tested. The draft used policy v4.0 and listed 13 invoices at a scheduled stage, plus four below the seven-day threshold. It excluded the disputed invoice.
+The [reminder list](../step-03-behind-the-screen/work/reminder-list-run-1.md) was prepared on request in this chat. Scheduled-run behavior was not tested. The draft used policy v4.0 and listed 13 invoices at a scheduled stage, plus four below the seven-day threshold. It excluded the disputed invoice.
 
 ## Repeat in Claude Desktop
 

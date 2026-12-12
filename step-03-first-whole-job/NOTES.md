@@ -1,4 +1,4 @@
-# Step 01 transfer plan
+# Step 03 transfer plan
 
 *Planned, not tested.* Only the Codex reconciliation is available. Agreement between apps has yet to be checked.
 

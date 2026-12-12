@@ -1,4 +1,4 @@
-# Step 02 notes
+# Step 04 notes
 
 ## Independent AI review
 
@@ -16,6 +16,6 @@ Run the figures, workbook, memo and slides prompts in the other app using the sa
 | Workbook | Filterable invoice list and formula-driven summary. | Pending comparison |
 | Memo | Policy-based actions and the three approved edits from the independent review. | Pending comparison |
 | Slides | Five slides. Figures and footers verified. | Pending comparison |
-| File location | Saved directly in [work/claude](work/claude/). | Record the app location and where the files were downloaded. |
+| File location | Saved directly in [work/claude](../step-02-three-deliverables/work/claude/). | Record the app location and where the files were downloaded. |
 
 After the repeat, record whether the age-band totals agreed and which app produced the better workbook, memo and slides, with a reason for each.
