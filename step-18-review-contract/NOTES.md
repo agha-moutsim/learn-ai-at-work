@@ -23,7 +23,10 @@ I missed Question 13. I chose C because I thought two AI workers might make the 
 
 ## Check Yourself
 
-Assessment pending. I will record each domain score and the sections to reread for any domain below 70% after I complete it.
+- Flashcards: all correct (100%).
+- Final quiz: 8/10 (80%).
+
+The assessment showed only my overall score, so I could not identify any exam domains below 70%.
 
 ## My reflection
 
