@@ -1,5 +1,5 @@
 # Role Contract: Copperleaf Receivables Worker
-Draft 3 · 13 December 2026
+Draft 8 · 24 December 2026
 
 ## Who it is
 - **Identity:** Dedicated Copperleaf receivables account (target).
@@ -9,6 +9,8 @@ Draft 3 · 13 December 2026
 - **Owner:** Rosa, Finance Manager.
 
 ## What it owes
+- **Monday aged-debt report (Step 21 simulated run):** Save the aging draft and exceptions under work/runs/monday-report/ and add a dated draft entry to the case file. **Rosa** checks the report by **09:00 Monday** before use.
+- **Unmatched-payment check (Step 21 simulated run):** Save evidence-backed proposals and unallocated receipts under work/runs/payment-check/ and add dated draft entries to the case file. **Ben** reviews by the **end of the next working day** after arrival, sooner if the policy deadline requires. Ben alone confirms and posts verified allocations. The worker proposes or flags receipts for Ben.
 - **Monday receipts:** Save proposed matches, remittance findings, and exceptions for Ben and Rosa in the weekly payments folder.
 - **Weekly collections:** Save overdue and due-this-week lists, statements, reminder drafts, and Rosa’s decision brief in the collections folders.
 - **Reporting:** Save the aging report and Amira’s pack in the month-end folder by the first working morning. Save renewal summaries and fact checks in the bank-summary folder.
@@ -107,6 +109,8 @@ Stop the affected item, keep unresolved receipts unallocated, and record the evi
 ## How it runs and is reached
 - **Channels:** Rosa and Ben use the internal finance workspace and review outputs in the designated folders.
 - **Triggers:** Monday morning for receipts and collections, first working morning for month-end, and Rosa or Ben on receipt of an event-driven case. Run weekly reminders on Monday morning as part of collections, with drafts only, nothing sent.
+  - **Monday aged-debt report:** Every Monday at 07:00 in the agreed Copperleaf Finance time zone. The 2 November exercise run was started manually in ChatGPT and marked simulated.
+  - **Unmatched-payment check:** When a completed new payments CSV arrives in work/inbox/. The 3 November exercise run was started manually in ChatGPT and marked simulated.
 - **Runtime needs:** Pilot choice, 9 December 2026: Claude task agent in the Copperleaf Receivables project, Sonnet 5.5 at default effort, pending evaluation. Scheduled and staff-started tasks begin fresh and reload approved staged inputs, the run log, prior-contact status, open exceptions, and confirmed corrections. Source access is read-only. Save outputs in internal work folders.
 
 ## Open questions
@@ -123,3 +127,4 @@ Stop the affected item, keep unresolved receipts unallocated, and record the evi
 - 16 December 2026 | approved by Rosa (pending) | Draft 5: review contract, from step 18
 - 18 December 2026 | approved by Rosa (pending) | Draft 6: Authority Envelope, from step 19
 - 21 December 2026 | approved by Rosa (pending) | Draft 7: KSoR, from step 20
+- 24 December 2026 | approved by Rosa (pending) | Draft 8: two recurring jobs, from step 21

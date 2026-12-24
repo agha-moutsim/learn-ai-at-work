@@ -1,0 +1,16 @@
+# Weekly receivables handoff for Rosa and Ben
+
+We started both practice runs manually in ChatGPT. Monday at 7:00 and the arrival of an inbox CSV are the triggers the job sheets describe. For this setup, start each run by hand and mark it simulated.
+
+| Job | When to start and what to use | Where to find the result |
+| --- | --- | --- |
+| [Monday aged-debt report](jobs/monday-report.md) | Start at 07:00 Monday. Read the case file first, then the weekly brief, Authority Envelope, approved policy references, current invoice ledger, receipts, customer list and confirmed corrections. For the 2 November practice run, compare with the corrected Step 9 report. | [November 2 report and review](runs/monday-report/2026-11-02/checker-review.md). The dated folder has the report, run status and checker output. |
+| [Unmatched-payment check](jobs/unmatched-payment-check.md) | Start when a complete new CSV arrives in the inbox. Read the case file first, then the triggering CSV, brief, Authority Envelope, approved policy references, current invoices, customer list, prior receipts and confirmed corrections. | [November 3 payment check](runs/payment-check/payments-2026-11-03/payment-check.md). The same folder has the run status. Ben's follow-up is in the [case file](case-file.md). |
+
+**Rosa checks the Monday report by 09:00 Monday.** Look for the dated report and run status even if no alert arrives. Check the balances, aging bands and disputed total to the cent against the approved comparison. Review the exceptions before anyone relies on the report. If the report or status is missing, or the run is blocked, check the inputs and arrange a manual report or a reviewed retry. For the 2 November exercise, use the corrected Step 9 reporting basis. Verify current postings separately before live use.
+
+**Ben checks inbox arrivals against run statuses at the end of each working day.** Review each result by the end of the next working day, or sooner if the policy deadline requires. Check that every distinct receipt has one evidenced outcome and that counts and amounts reconcile. If a result is missing or blocked, review the receipt manually or start a reviewed retry. Follow up on unallocated receipts within five working days of receipt. For PAY-9043, request remittance evidence. It remains unallocated.
+
+**Who can ask and approve.** Rosa can request the aging report and exception summary. Ben can start checks for new receipts and ask for supporting evidence. The worker prepares internal drafts, flags exceptions, and writes dated draft entries to the case file. Only authorized staff approve decisions or change official records. Ben confirms and posts verified allocations and handles routine customer follow-up. Rosa approves holds and refunds and signs and sends final notices. Keep the source records read-only for the worker and bank details out of its inputs.
+
+**Baseline and evidence.** The estimated manual baseline is **2 hours 30 minutes of active staff time** per typical week. The simulations showed that the aging report matched the corrected Step 9 figures to the cent and that the payment check handed one unresolved receipt to Ben without posting it. Actual time savings remain unmeasured.

@@ -1,3 +1,7 @@
 | Check | How I checked | Result |
 | --- | --- | --- |
 | Verify that PAY-9043 appears once and is unallocated for Ben | Searched the case file for PAY-9043, counted its entries, and checked the status and owner | PAY-9043 appears once in the case file and is unallocated for Ben. |
+| Delegation map against Authority Envelope | Compared the owner and permitted actions in each map step with the Authority Envelope. | I checked the map against my Authority Envelope and found no mismatches. |
+| Simulated Monday report against corrected Step 9 figures | Compared the report totals with the corrected Step 9 report. The saved checker review separately traces the 26,280.00 deductions exception through the receipt and opening-balance reconciliations. | I reviewed the simulated Monday report and the totals match. |
+| Research quotes and applicability for Amira’s plan | Reviewed the quoted guidance from the UK Small Business Commissioner, business.gov.au and the Australian Small Business and Family Enterprise Ombudsman against the linked sources and Copperleaf’s workflow. | I reviewed the quotes and the sources fit. |
+| November 2 overdue balances for Amira’s plan | Checked the totals in the plan. The analysis shows 39,552.94 total open, including 18,946.92 undisputed overdue and 1,084.06 disputed, with 15,586.47 overdue across Harbourline and Westgate. | I checked the totals and they match. |
