@@ -26,3 +26,7 @@ The [saved corrected Step 9 report](../../step-07-month-end-setup/step-07-month-
 ## Draft run entries
 
 Add the run date, job, input or report link, payment or invoice IDs, status and evidence, reviewer, deadline and open decision. Reuse existing IDs on a replay and retain the earlier evidence when a status changes.
+
+- **2 November 2026 · Monday report (simulated).** [Report](runs/monday-report/2026-11-02/report.md) and [review](runs/monday-report/2026-11-02/checker-review.md). Draft for Rosa, Monday 09:00 review. Confirm live posting status for the Station Square, Bluebell and Westgate items before live use.
+
+- **3 November 2026 · Unmatched-payment check (simulated) · PAY-9043.** [Run](runs/payment-check/payments-2026-11-03/payment-check.md) · [inbox receipt](inbox/payments-2026-11-03.csv). **Unallocated for Ben**, 1,414.76. Similar payer name and equal balance on INV-4141 were leads. The reference gives no verified invoice ID. Ben reviews by end of 04 November 2026 and requests remittance by 10 November 2026 on a Monday–Friday calendar. No allocation posted.
