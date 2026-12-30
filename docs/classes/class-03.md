@@ -187,7 +187,7 @@ Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 Never send, email, message, pay or delete anything, and never contact a customer. You may only draft, and drafts go in the step's work folder. If a task seems to need any of those actions, stop and ask me.
 ```
 
-If you didn't already in [Step 00, check 7](../../step-00-readiness-check/README.md#7-working-with-your-projects-coordinator), also tell the coordinator in your project's main chat: `Before you start any thread, tell me what it will do and wait for my go-ahead.`
+If you didn't already in [Step 00, check 2](../../step-00-readiness-check/README.md#2-working-with-your-projects-coordinator), also tell the coordinator in your project's main chat: `Before you start any thread, tell me what it will do and wait for my go-ahead.`
 
 In a project, Claude's threads run in **auto mode**: they edit files and run commands without asking you each time, and the project has no setting that makes them ask before every action (an ordinary chat has one; see [Finding things in the apps](../../step-00-readiness-check/README.md#make-it-ask-before-it-acts)). So "ask me first" is an *instruction* here, not a lock. That's why instruction 5 tests it, and why you still read every change in GitHub Desktop before you push. When a thread stops to ask for your approval, the question waits inside that thread: answer it there.
 
@@ -274,7 +274,9 @@ Do it in the **chat tab** of Claude Desktop, in your project, with the two skill
 
 **2. The book's Check yourself round,** on your own in the book, with no AI. Write your score for each exam domain in the step's `NOTES.md`: [step 04](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/), [step 05](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/).
 
-**3. Practice questions.** Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
+**3. Practice questions,** on their own pages: [step 4](https://panaversity.github.io/learn-ai-at-work/practice/step-04.html) and [step 5](https://panaversity.github.io/learn-ai-at-work/practice/step-05.html). Answer each one on your own first, then read the answer and the reasons.
+
+Or answer them in the **chat tab** of Claude Desktop with the practice-questions skill, when you want to ask about an answer. Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
 
 ```text
 Practice questions for class 3.

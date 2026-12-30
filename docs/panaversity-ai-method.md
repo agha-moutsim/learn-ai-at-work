@@ -42,7 +42,7 @@ You don't need every part of the method on day one. In [Step 00](../step-00-read
 
 1. Read Copperleaf's ask and say in one sentence what "done" means.
 2. Fork and clone the repo, and link the folder to a Claude project that is told never to commit or push.
-3. In the project's main chat, paste the step's prompt: it is your brief. The coordinator starts a thread for the job and reports back; open the thread to read its full result.
+3. In the project's main chat, ask Claude to teach you the step, and go through its prompt together: it is your brief. The coordinator starts a thread for the job and reports back; open the thread to read its full result.
 4. Check the result yourself, as the step's **Check it** section shows.
 5. Read the changes in GitHub Desktop, then commit and push them yourself (and tag the end of each milestone).
 
@@ -108,6 +108,8 @@ You set it up once, in [Step 00](../step-00-readiness-check/README.md), Part A, 
 5. **Brief Claude in the project's main chat;** its coordinator starts a thread for each step's work.
 6. **Optional: repeat the job in ChatGPT.** We recommend doing all the work in Claude. If you want practice in a second app, ChatGPT doesn't work on your folder, so you attach the files and save its result into `work/` yourself.
 
+**Your computer or the cloud? Choose by the job.** Work in the folder on your computer when you want more control: you can watch the work as it happens, stop it and correct it. That suits most steps here, because you are learning the work as you do it. Use the cloud project from step 7 for a job that can run on its own in the background, such as that step's overnight job, when you have a way to check the result and the files may be stored there. Either way, you read the changes before they join your work.
+
 **The method outlasts the tools.** These are the tools we use as of November 2026. If one changes, keep the role and swap the tool.
 
 | Role | Our tool today |
@@ -139,10 +141,12 @@ A **four-part brief** is one message, in plain sentences, that answers four ques
 | **Format** | What shape should it come back in, and where does it go next? |
 | **Constraints** | What rules must the result follow, and how far may Claude go without checking with you? |
 
-Five habits make a brief work:
+Seven habits make a brief work, in Claude, ChatGPT and other strong models:
 
 - **End the outcome with a "Done when" sentence.** It tells Claude when to stop, and gives you a test.
 - **Describe the result, not the steps.** Write a step only when a rule requires it, such as "Rosa approves every write-off".
+- **Spend your words on what the files can't tell Claude.** Say who will use the result, how long it should be, what to show as proof and what to leave out. Claude can read the rest itself.
+- **Offer your theory as a theory.** When something is wrong, write "I suspect a duplicate payment. Test that against at least one other explanation before you change anything, and show me the figures that prove the cause." Otherwise Claude may fix the cause you named and not the real one.
 - **Name the source that wins.** Say which file or policy to follow, such as Copperleaf's credit policy, and what to do when it is silent.
 - **Ask for what it couldn't check.** End with a list of anything Claude couldn't verify, so you know where to start your review.
 - **Decide how the work will be graded.** Write two kinds of checks. Pass-or-fail checks decide whether the work is acceptable, such as "the totals match the bank file" or "every fact is in Copperleaf's files". Graded areas measure quality, each with what a 10 means, such as "Clarity: Rosa can act on it without asking a question". The book calls this agreed list of checks a review contract, and you write one in [step 18](../step-18-review-contract/README.md).
@@ -161,13 +165,19 @@ A first draft is rarely the best one, and many small rounds of improvement are t
 1. **Claude runs the checks and grades the work out of 10** in each area, with the best model your plan offers. Every grade cites its evidence, such as the file and row a figure came from.
 2. **Claude improves it until each area reaches 9.5 and every check passes.** It improves a little, checks and grades again, and repeats. A grade goes up only when the work changed or new evidence came in.
 3. **A different AI reviews it independently,** ChatGPT first. The best way is to open the same folder in **Codex**, OpenAI's agent app, and tell it to review only and change no files: it then reads the brief, the checks, Copperleaf's files and the work exactly as they are. If you can't use Codex, ask Claude to make a zip of those files and give the zip to ChatGPT on the web. If you work only in Claude, use a fresh incognito Claude chat with the same files instead: a different AI notices more, but a fresh chat is still independent of the one that did the work. Either way, don't show it Claude's grades, so it judges the work for itself. Ask for findings, each with the problem, its evidence, how serious it is and a fix.
+
+   ```text
+   Check this step's work against the brief, the step's checks and Copperleaf's files. Don't rely on what its author says was checked. For each requirement, say: met, not met, or could not be checked, and give the evidence. Then list each problem, with how serious it is and a fix. Don't change any files.
+   ```
+
 4. **Paste the review back into Claude,** which weighs each finding, fixes the ones that hold up, and says why it rejected any others.
 5. **Claude runs every check again on the final version,** because a fix can break something that was right before. Only then does the work go to Step 5.
 
-Three habits keep the rounds honest:
+Four habits keep the rounds honest:
 
 - **Say what each grade means,** for example that accuracy means every figure can be found in Copperleaf's files.
 - **Limit the rounds,** to three for example, so Claude improves the work and not just the score. At the limit, Claude stops and lists what it couldn't fix. A graded area below 9.5 can be accepted, with the gap written down. A failed check can't: a wrong figure is fixed before the work is kept.
+- **Say how much checking you want.** Newer models check more by default, and checking everything again after every small fix is slow. Ask Claude to check what it changed after each fix, then run every check once on the final version. That last full run always happens.
 - **Check what may go to another AI.** Each reviewer is one more company that sees the work. Copperleaf's data is made up, so it may go; with real work, follow your company's rules.
 
 The grades are a guide, not proof: a 9.5 doesn't show that every fact is right, and two AIs agreeing doesn't either. That is why you check the facts yourself in Step 5. The method is named after Dr. Gilsdorf, who taught Zia Khan business communication in an MBA class at Arizona State University, and who taught that you improve what you write by going over it again and again.
@@ -185,6 +195,8 @@ AI can be confidently wrong, so the last word belongs to a person. You decide wh
 **On a team** (at work, not in this bootcamp), your work goes on a separate branch, and the project owner reviews it in a pull request before it joins the main version. Never open a pull request to the bootcamp repo.
 
 **Learn from each step.** After each step, take five minutes to ask what Claude got wrong more than once, what the brief was missing, and which check caught a real problem. Write the answers in the step's `NOTES.md`, and put lasting lessons in your Claude project's instructions, so the next step starts with them. Read those changes before you keep them, because they shape every later step.
+
+**When a new model comes out, change very little.** Your briefs, your checks and your approvals stay the same, because they say what the job needs, not how one model behaves. Try an old brief unchanged on three to five jobs whose right answers you know, such as steps you have already checked. Compare the quality, the time and the cost. Then add or remove a line only for a problem you saw.
 
 ## One bootcamp step, start to finish
 

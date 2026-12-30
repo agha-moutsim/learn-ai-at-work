@@ -2,6 +2,9 @@
 
 This guide is for students who take the bootcamp [Put AI Workers to Work](../README.md) in a class with an instructor. Use it once, at the start of the semester: **[Start here](#start-here-at-the-start-of-the-semester)** sets everything up. Each week after that, go to **[Your class, week by week](classes/README.md)**, the page with every class's workspace. This guide then explains how the bootcamp and the classes work, lists all 13 classes, and ends with grading, help and the rules. You learn by doing: in every class you hand Claude real work for Copperleaf Supply, the bootcamp's client, and check what comes back.
 
+> [!IMPORTANT]
+> **🧑‍🏫 The AI teaches this bootcamp. You don't read it like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`: your agent starts teaching by itself, from Step 00. It reads the step pages, gives you directions, asks you questions and checks your work ([how to use this bootcamp](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)). In class your instructor teaches beside it. At home, your agent is your teacher.
+
 ## Start here: at the start of the semester
 
 **Two pages, two jobs.** Use this guide **once, at the start of the semester**, to set everything up and to understand how the bootcamp works. After that, go each week to **[Your class, week by week](classes/README.md)**: it has every class's workspace (the reading before it, today's prompts and the home work), when to submit, the two skills and where to get help. Bookmark it.
@@ -31,7 +34,7 @@ Most importantly, the classes teach a progression that goes far beyond ordinary 
 
 Classes 1 to 6 take you from understanding AI to delegating work and verifying it; classes 7 to 10 to designing an AI Worker; classes 11 and 12 to governing and managing one. The README's [six stages](../README.md#beyond-ai-literacy-the-six-stages) table shows which steps practise each.
 
-The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 17 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 347 in all, each with an explanation of why every wrong choice is wrong. After class 13, steps 25 to 27 add the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
+The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 17 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 350 in all, each with an explanation of why every wrong choice is wrong. After class 13, steps 25 to 27 add the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
 
 **Which exam?** PCAO-F is Panaversity's certification for this material. Anthropic's CCAO-F is currently open only to people who work at an organization in its Claude Partner Network, so many students book PCAO-F; step 25 explains both.
 
@@ -184,7 +187,7 @@ The top row is set up once, in class 1. The bottom row repeats for every step, a
 **Then, for every step:**
 
 1. **Sync.** On your fork's GitHub page click **Sync fork → Update branch**, then **Fetch origin** and **Pull origin** in GitHub Desktop, so you have the latest version of the bootcamp.
-2. **Open your Claude project's main chat** for the step, and paste the step's prompts one at a time. Its coordinator starts a thread for the work. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
+2. **Open your Claude project's main chat** for the step, and type `Start a thread for step 05 and teach me the step there` (with your step's number). Its coordinator starts the thread, and Claude goes through the step's prompts with you, one at a time. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
 3. **Check the work** against Copperleaf's files, using the step's checks.
 4. **Read the changes in GitHub Desktop.** Every changed file is listed with what changed, line by line. Open any sheet, document or slide file the job made.
 5. **Commit and push.** Write a short summary, click **Commit to main**, then **Push origin**.
@@ -218,7 +221,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 
 ### Free account or Claude Pro
 
-You can use a free Claude account. The $20 a month Claude Pro plan is needed only where a class says so, for features the free plan lacks: a project that works on your own folder, scheduled runs, skills, connectors and cloud sessions.
+You can use a free Claude account. The $20 a month Claude Pro plan is needed only where a class says so, for features the free plan lacks: a project that works on your own folder, scheduled runs, connectors and cloud sessions.
 
 Without Pro, Claude can't work in your folder, and that affects every class from class 2 on, not only the parts marked Pro. Your instructor shows the free route once in class 1, and the next section explains it step by step.
 
@@ -226,7 +229,7 @@ Without Pro, Claude can't work in your folder, and that affects every class from
 
 This section explains exactly how to do the bootcamp on a free Claude account, and how to **simulate** a Pro feature you don't have. Simulating means doing the same job by hand, at the time the feature would have done it, and saying honestly that you did. You learn the same skills; only the evidence is weaker, because a simulation can't prove the job really ran without you.
 
-**1. Set up once, in class 1.** Follow Step 00 as everyone else does, but skip A7 (the Claude project) and do A9 instead ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). You still fork, clone and use GitHub Desktop: only the Claude part changes. In Step 00's results table, write "free route, no project" for check 7, and write "Route: free" at the top of `NOTES.md`.
+**1. Set up once, in class 1.** Follow Step 00 as everyone else does, but skip A7 (the Claude project) and do A9 instead ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). You still fork, clone and use GitHub Desktop: only the Claude part changes. In Step 00's results table, write "free route, no project" for check 2, and write "Route: free" at the top of `NOTES.md`.
 
 **2. In every step, work in an ordinary chat.** Claude can't open your folder on a free account, so you carry the files to it and carry its work back:
 
@@ -246,7 +249,7 @@ This section explains exactly how to do the bootcamp on a free Claude account, a
 
 Never present a simulated run as a live one, not even by leaving the label off: that fails the step.
 
-**4. What you do in each class.** Classes 2, 6, 8, 9 and 12 need nothing from Pro, and neither do steps 22, 25 and 27. Everything else is below, in the steps' own words.
+**4. What you do in each class.** Classes 2, 5, 6, 8, 9 and 12 need nothing from Pro, and neither do steps 22, 25 and 27. Everything else is below, in the steps' own words.
 
 | Class | Step | Pro feature | What you do on the free route | Label it |
 | --- | --- | --- | --- | --- |
@@ -254,8 +257,8 @@ Never present a simulated run as a live one, not even by leaving the label off: 
 | 3 | 04 | A connector (optional part only) | Skip it: it is optional and earns no points | Nothing |
 | 3 | 05 | A scheduled task (the reminder list) | Run the reminder-list instruction by hand at the time you would have scheduled it; save it as `work/reminder-list-run-1.md`. In `NOTES.md`, write what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written | **simulated** in the file's first line |
 | 4 | 07 | An overnight scheduled job | Start the job in an ordinary chat in the evening; do the morning check exactly as written | **simulated: not run unattended** on the pack |
-| 5 | 08 | A skill the team shares | Write `SKILL.md` as asked, then paste its steps at the top of a chat for the "with the skill" test | **simulated** on that test |
-| 5 | 09 | A skill for the month-end | Paste the skill's steps into an ordinary chat instead of adding the skill; the script, the run and the tests work as written | **simulated** |
+| 5 | 08 | None: skills work on the free plan | Upload the skill as written. Only if your plan won't take it, paste its steps at the top of a chat for the "with the skill" test | Nothing, or **simulated** on that test if you pasted the steps |
+| 5 | 09 | None: skills work on the free plan | Upload the skill as written. Only if your plan won't take it, paste its steps into an ordinary chat; the script, the run and the tests work as written | Nothing, or **simulated** if you pasted the steps |
 | 7 | 13 | Handing work off (a scheduled task in your cloud project) | Give the complete instruction to a fresh ordinary chat with no other context | **simulated: not run unattended** |
 | 10 | 19 | Project permissions, and the connectors on your account, to narrow | In instruction 4, list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead | Nothing: this is a real test of your own settings |
 | 10 | 20 | A separate project with only approved knowledge, and a connector | Put the five concepts in one zip, attach only that zip to a fresh chat with the project instructions pasted first, and run the tests there. Memory and incognito work on free plans | **simulated** in `project-setup.md` |
@@ -298,9 +301,9 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 | 5. Configuration and knowledge management | 15% |
 | 6. Responsible use, data protection and governance | 17% |
 
-**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 17 scenario questions in this style, 347 in all, enough to cover what the step teaches. After finishing a step's work, answer each one on your own, in about two minutes, before you see its answer: in the chat tab, `Practice questions for step 5.` runs them one at a time and explains each answer after you give it (or answer all on paper, then open the answers at the end of the section). Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
+**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 17 scenario questions in this style, 350 in all, enough to cover what the step teaches. After finishing a step's work, answer each one on your own, in about two minutes, before you see its answer: in the chat tab, `Practice questions for step 5.` runs them one at a time and explains each answer after you give it (or answer them without any AI, on [the step's own page](https://panaversity.github.io/learn-ai-at-work/practice/), or on paper). Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
 
-**No class time goes to practice questions:** they are home work, in the practice-questions skill (`Practice questions for class 4.`). The timed sittings come at home too: the Basic Concepts sample exam after class 6 (step 12), then, after class 13, the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B, in the optional classes 14 and 15 or at home.
+**No class time goes to practice questions:** they are home work, on [their own pages](https://panaversity.github.io/learn-ai-at-work/practice/) or in the practice-questions skill (`Practice questions for class 4.`). The timed sittings come at home too: the Basic Concepts sample exam after class 6 (step 12), then, after class 13, the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B, in the optional classes 14 and 15 or at home.
 
 **One rule:** never paste a sample exam or mock question into an AI chat. The point is to find out what you know.
 
@@ -362,7 +365,7 @@ The bank wants a one-page summary before it renews the overdraft, and Rosa will 
 
 Rosa wants to be sure only she can cause anything to be sent to a customer, whoever asks the shared worker. Then she wants the month-end report built the same way every time, whoever runs it.
 
-**Claude plan:** Pro for the two skills, in steps 08 and 09. Submit milestone 1 after it, with **defence 1** (step 09).
+**Claude plan:** No Pro feature: skills work on the free plan too. Submit milestone 1 after it, with **defence 1** (step 09).
 
 **Open the [class 5 workspace](classes/class-05.md)** for the reading before class, the plan for the 3 hours, today's prompts, what to tick before you leave, and the home work.
 
